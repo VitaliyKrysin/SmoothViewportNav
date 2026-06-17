@@ -1,0 +1,24 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Smooth Viewport Navigation (UE 5.8 unbounded-cursor fix)",
+	"Description": "Restores smooth editor viewport camera rotation (RMB free-look, orbit, dolly, pan) in UE 5.8 by disabling the 'unbounded cursor' delta path on the new ITF camera-navigation interactions, while keeping the new transform gizmos enabled.",
+	"Category": "Editor",
+	"CreatedBy": "Vetal",
+	"CreatedByURL": "https://github.com/VitaliyKrysin/SmoothViewportNav",
+	"DocsURL": "https://github.com/VitaliyKrysin/SmoothViewportNav#readme",
+	"SupportURL": "https://github.com/VitaliyKrysin/SmoothViewportNav/issues",
+	"EngineVersion": "5.8.0",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "SmoothViewportNav",
+			"Type": "Editor",
+			"LoadingPhase": "PostEngineInit"
+		}
+	]
+}
